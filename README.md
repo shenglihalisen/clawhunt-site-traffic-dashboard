@@ -27,7 +27,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 全部断言通过（见 `verification-evidence.json`） |
+| `python tools/verify.py` | `ALL CHECKS PASSED (87/87)` |
 | 6 个筛选状态与 Python 复算 | 差 ≤ 1e-6 |
 | 120 个筛选组合 | 数值全有限 |
 | 视口 | 390 / 768 / 1440 无横向滚动 |
