@@ -1,0 +1,437 @@
+{
+ "task": "site-traffic-dashboard",
+ "checks_total": 84,
+ "passed": 84,
+ "all_passed": true,
+ "checks": [
+  {
+   "name": "file exists: README.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: LICENSE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: PROVENANCE.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: rubric.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: ACCEPTANCE.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: task/brief.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/spec.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/reference.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/data/daily.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/data/funnel.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/data/pages_monthly.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/data/targets.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/data/data_dictionary.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/README.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/index.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/styles.css",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/data.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/app.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/gen_data.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/build_data_js.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/capture_reference.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/verify.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "solution has no http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no package.json / node_modules",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rubric defines V1-V5 / F1-F6 / Q1-Q6 / negative checks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "brief covers R1-R10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "README is bilingual",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dataset sanity: 5475 daily rows, 80 funnel rows, 600 page rows",
+   "ok": true,
+   "detail": "(5475, 80, 600)"
+  },
+  {
+   "name": "pages_monthly views tie to daily pageviews",
+   "ok": true,
+   "detail": "(6652675, 6652675)"
+  },
+  {
+   "name": "page loads with zero console errors",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "title mentions 拾光志",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "default state is ALL/全部/全部",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "metrics parity ALL/全部/全部 (sessions=3729063)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "metrics parity Q1/全部/全部 (sessions=878556)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "metrics parity Q2/自然搜索/全部 (sessions=373902)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "metrics parity Q3/全部/移动 (sessions=435297)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "metrics parity Q4/社交/桌面 (sessions=74771)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "metrics parity ALL/邮件/平板 (sessions=17770)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "trend parity ALL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trend parity Q1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "channelBars parity ALL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "channelBars parity Q1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "deviceBars parity ALL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "deviceBars parity Q1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "funnelSteps parity ALL/全部",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "funnelSteps parity Q3/全部",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "topPages parity ALL/全部/全部",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "topPages parity Q4/社交/桌面",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "KPI sessions text = 3,729,063",
+   "ok": true,
+   "detail": "3,729,063"
+  },
+  {
+   "name": "KPI pageviews text = 6,652,675",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "KPI bounce text = 48.8%",
+   "ok": true,
+   "detail": "48.8%"
+  },
+  {
+   "name": "KPI subRate text = 3.52%",
+   "ok": true,
+   "detail": "3.52%"
+  },
+  {
+   "name": "KPI attainment text",
+   "ok": true,
+   "detail": "目标完成 95.2%"
+  },
+  {
+   "name": "trend chart has 12 points + polyline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "channel chart has 5 bars",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "device chart has 3 segments",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "funnel chart has 4 bars",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Top 8 table renders 8 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first table row matches #1 page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Q2 button updates state & KPI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "select filters update state & KPI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reset restores default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV export has metric block + 8 page rows",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "name": "CSV top row = #1 page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV export status message shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors after interactions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "URL params initialise filters",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "?diag=1 emits parseable diagnostics",
+   "ok": true,
+   "detail": "{\"quarter\":\"Q2\",\"channel\":\"自然搜索\",\"device\":\"移动\",\"sessions\":171955,\"bounceRate\":51.7606350498677,\"subRate\":2.5998791127086"
+  },
+  {
+   "name": "all loaded resources come from 127.0.0.1",
+   "ok": true,
+   "detail": "['http://127.0.0.1:8174/solution/styles.css', 'http://127.0.0.1:8174/solution/data.js', 'http://127.0.0.1:8174/solution/app.js']"
+  },
+  {
+   "name": "deterministic screenshot: two loads share SHA-256",
+   "ok": true,
+   "detail": "('e62eed080d47a61e', 'e62eed080d47a61e')"
+  },
+  {
+   "name": "reference.png similarity >= 0.99",
+   "ok": true,
+   "detail": "1.0000 px_diff>12=0.000%"
+  },
+  {
+   "name": "768 px viewport has no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "390 px viewport has no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "evidence exists: shot_390.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evidence exists: shot_768.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evidence exists: shot_1440.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: CSS defines :focus-visible styles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: CSS honours prefers-reduced-motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: every control stays in the tab order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README embeds a screenshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README has a known-limits section",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "markup: <html lang> and viewport meta present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "markup: no inline onclick handlers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stability: all 120 filter combos finite",
+   "ok": true,
+   "detail": "120"
+  }
+ ],
+ "reference_similarity": 1.0,
+ "determinism_sha256": "e62eed080d47a61e1670facec3f128fd26ee5fd581108a4618186f38b61fc862",
+ "headline": {
+  "sessions": 3729063,
+  "pageviews": 6652675,
+  "bounceRate": 48.783514786422224,
+  "subRate": 3.521876675186233,
+  "attain": 95.23848806027327
+ }
+}

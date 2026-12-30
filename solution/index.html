@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拾光志 · 2025 网站流量分析看板</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><h1>拾光志 <em>2025 网站流量分析</em></h1></div>
+  <span class="chip">Sessions / Bounce / Funnel · 5 渠道 · 3 设备 · 365 天</span>
+</header>
+
+<section class="filters" aria-label="筛选">
+  <div class="seg" id="qBtns" role="tablist">
+    <button data-quarter="Q1">Q1</button><button data-quarter="Q2">Q2</button><button data-quarter="Q3">Q3</button>
+    <button data-quarter="Q4">Q4</button><button data-quarter="ALL" class="active">全年</button>
+  </div>
+  <label class="sel"><span>渠道</span>
+    <select id="selChannel"><option>全部</option><option>自然搜索</option><option>直接访问</option><option>社交</option><option>推荐</option><option>邮件</option></select>
+  </label>
+  <label class="sel"><span>设备</span>
+    <select id="selDevice"><option>全部</option><option>桌面</option><option>移动</option><option>平板</option></select>
+  </label>
+  <span class="period" id="periodLabel">2025 全年（1–12 月）</span>
+  <span class="spacer"></span>
+  <button id="btn-reset">重置筛选</button>
+  <button id="btn-csv" class="primary">导出当前视图 CSV</button>
+</section>
+
+<section class="kpis" aria-label="关键指标">
+  <div class="card"><span class="k">总会话数</span><span class="v" id="kpi-sessions">—</span><span class="s" id="kpi-attain">—</span></div>
+  <div class="card"><span class="k">页面浏览量</span><span class="v" id="kpi-pv">—</span><span class="s" id="kpi-pps">—</span></div>
+  <div class="card"><span class="k">跳出率</span><span class="v" id="kpi-bounce">—</span><span class="s">bounces / sessions</span></div>
+  <div class="card"><span class="k">平均互动时长</span><span class="v" id="kpi-dur">—</span><span class="s">duration_s / sessions</span></div>
+  <div class="card"><span class="k">订阅转化率</span><span class="v" id="kpi-sub">—</span><span class="s" id="kpi-subnote">—</span></div>
+  <div class="card"><span class="k">口径</span><span class="v">5 渠道 × 3 设备</span><span class="s">漏斗仅按季度 × 渠道</span></div>
+</section>
+
+<section class="charts">
+  <div class="panel wide">
+    <div class="panel-head"><h2>逐月会话数</h2><span class="hint" id="trendHint">—</span></div>
+    <div class="chart" id="chart-trend"></div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>渠道会话数</h2><span class="hint" id="channelHint">—</span></div>
+    <div class="chart" id="chart-channel"></div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>设备分布</h2><span class="hint" id="deviceHint">—</span></div>
+    <div class="chart" id="chart-device"></div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>转化漏斗</h2><span class="hint" id="funnelHint">—</span></div>
+    <div class="chart" id="chart-funnel"></div>
+  </div>
+</section>
+
+<section class="panel table-panel">
+  <div class="panel-head"><h2>Top 8 页面（按浏览量）</h2><span class="hint" id="tableHint">—</span></div>
+  <div class="table-wrap">
+    <table id="pageTable">
+      <thead><tr><th>#</th><th>页面</th><th class="num">浏览量</th><th class="num">占比</th></tr></thead>
+      <tbody id="pageRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>拾光志 2025 流量看板 · 数据为合成示例</span>
+  <span id="exportStatus"></span>
+  <span id="diagFlag"></span>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
