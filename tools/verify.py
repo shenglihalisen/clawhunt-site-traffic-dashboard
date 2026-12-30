@@ -495,6 +495,19 @@ def main():
         html_txt = open(os.path.join(ROOT, "solution", "index.html"), encoding="utf-8").read()
         check("markup: <html lang> and viewport meta present", ("lang=\"zh-CN\"" in html_txt) and ("name=\"viewport\"" in html_txt))
         check("markup: no inline onclick handlers", "onclick=" not in html_txt)
+        # ---- round-2/3 edge & robustness assertions ----
+        b.go(base + "?quarter=BOGUS&channel=火星&device=量子")
+        check("edge: invalid URL params fall back to defaults",
+              b.ev("window.__app.state().quarter") == "ALL"
+              and b.ev("window.__app.state().channel") == "全部"
+              and b.ev("window.__app.state().device") == "全部")
+        extreme = b.ev("(function(){var out=[];var qs=['Q1','Q2','Q3','Q4','ALL'],cs=['全部','自然搜索','直接访问','社交','推荐','邮件'],ds=['全部','桌面','移动','平板'];for(var a=0;a<qs.length;a++)for(var c=0;c<cs.length;c++)for(var d=0;d<ds.length;d++){var st={quarter:qs[a],channel:cs[c],device:ds[d]};var m=window.__app.metrics(st),t=window.__app.trend(st),ch=window.__app.channelBars(st),dv=window.__app.deviceBars(st),fn=window.__app.funnelSteps(st),tp=window.__app.topPages(st);var txt=JSON.stringify([m,t,ch,dv,fn,tp]);if(/NaN|undefined|null/.test(txt))out.push(qs[a]+'/'+cs[c]+'/'+ds[d]);}return out.length;})()")
+        check("edge: no NaN/undefined/null across 120 filter combos", extreme == 0, extreme)
+        b.go(base)
+        b.ev("document.getElementById('btn-csv').click()")
+        csv_ok = b.ev("(function(){var c=window.__app.lastCsv||'';return c.indexOf('metric,value')>=0 && c.indexOf('page,views,share_pct')>=0 && (window.__app.lastCsvRows||0)>=8;})()")
+        check("edge: CSV export contains metric header and >= 8 page rows", csv_ok is True)
+        b.go(base)
         ok_combos = b.ev("(function(){var qs=['Q1','Q2','Q3','Q4','ALL'],cs=['全部','自然搜索','直接访问','社交','推荐','邮件'],ds=['全部','桌面','移动','平板'];var n=0;for(var a=0;a<qs.length;a++)for(var c=0;c<cs.length;c++)for(var d=0;d<ds.length;d++){var m=window.__app.metrics({quarter:qs[a],channel:cs[c],device:ds[d]});if(!isFinite(m.sessions)||!isFinite(m.bounces))return false;n++;}return n;})()")
         check("stability: all 120 filter combos finite", ok_combos == 120, ok_combos)
     finally:

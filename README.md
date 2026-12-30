@@ -4,6 +4,10 @@
 
 ![首屏截图](evidence/shot_1440.png)
 
+![768px](evidence/shot_768.png) · ![390px](evidence/shot_390.png)
+
+> 逐条验收自查：[ACCEPTANCE.md](ACCEPTANCE.md)
+
 ## 怎么跑
 
 双击 `solution/index.html`，或 `cd solution && python -m http.server 8000`。

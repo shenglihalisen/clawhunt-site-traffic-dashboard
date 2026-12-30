@@ -193,7 +193,7 @@
       var cy = t + 24 + i * 50, w = Math.max(3, iw * steps[i].users / top);
       s += '<rect x="' + l + '" y="' + (cy - 13) + '" width="' + iw + '" height="26" rx="8" fill="#132230"/>';
       s += '<rect class="fn-bar" data-step="' + steps[i].step + '" x="' + l + '" y="' + (cy - 13) + '" width="' + w.toFixed(1) + '" height="26" rx="8" fill="' + colors[i] + '"/>';
-      s += '<text x="' + (l + 10) + '" y="' + (cy + 4) + '" font-size="12" fill="#07131c">' + steps[i].label + '</text>';
+      s += '<text x="' + (l + 2) + '" y="' + (cy - 16) + '" font-size="11" fill="#e6f1fb">' + steps[i].label + '</text>';
       s += '<text x="' + (l + iw) + '" y="' + (cy + 4) + '" text-anchor="end" font-size="11" fill="#e6f1fb">' + kfmt(steps[i].users);
       if (i > 0) s += ' · ' + pct(steps[i - 1].users > 0 ? steps[i].users / steps[i - 1].users * 100 : 0);
       s += '</text>';
